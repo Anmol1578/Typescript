@@ -1,11 +1,26 @@
-let Name: string = "Anmol" ;  // String varaible
+let Name: string = "Ethan"; // String
 console.log(Name);
 
-const myNum:number = 1234567890  
-console.log(myNum)
+
+// Number
+
+// const userId: number = 1234;
+// console.log(userId);
 
 
-const isRain : boolean = true;
-console.log(isRain)
+const userId = 1234; // Best Practice
+userId.toFixed();
+console.log(userId);
+
+const isRain: boolean = true; // boolean
+console.log(isRain);
 
 
+// any
+let Type: string;
+
+function getType() {
+  return "Typescript";
+}
+
+Type = getType();
